@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Validação EBAC</title>
+</head>
+<body>
+    <h2>Validação de Números</h2>
+
+    <form id="formNumeros">
+        <label for="campoA">Campo A:</label>
+        <input type="number" id="campoA" required>
+        <br><br>
+
+        <label for="campoB">Campo B:</label>
+        <input type="number" id="campoB" required>
+        <br><br>
+
+        <button type="submit">Enviar</button>
+    </form>
+
+    <p id="mensagem"></p>
+
+    <script>
+        const form = document.getElementById("formNumeros");
+        const mensagem = document.getElementById("mensagem");
+
+        form.addEventListener("submit", function(event) {
+            event.preventDefault(); // Evita o envio automático
+
+            const A = Number(document.getElementById("campoA").value);
+            const B = Number(document.getElementById("campoB").value);
+
+            if (B > A) {
+                mensagem.textContent = "✔️ Formulário válido! O número B é maior que o A.";
+                mensagem.style.color = "green";
+            } else {
+                mensagem.textContent = "❌ Formulário inválido! O número B deve ser maior que o A.";
+                mensagem.style.color = "red";
+            }
+        });
+    </script>
+</body>
+</html>

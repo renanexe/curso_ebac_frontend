@@ -1,0 +1,16 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+ul {
+    margin-top: 16px;
+}
+
+li {
+    cursor: pointer;
+    margin-bottom: 8px;
+}
+
+.concluida {
+    text-decoration: line-through;
+}
